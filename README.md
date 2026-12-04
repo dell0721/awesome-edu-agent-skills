@@ -1,5 +1,9 @@
 # 10 个开源教育 Skill · 核实清单
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#)
+[![Skills](https://img.shields.io/badge/agent--skills-10-blue.svg)](#)
+
 一份"看到就想收藏"的清单，值得先问三个问题：仓库真的存在吗？星标是真的吗？装了到底能干什么？
 
 这份 README 把 10 个仓库逐个核对过（星标 / fork 数据抓取于 2026-12-04），附上每个仓库的真实能力、官方安装命令和实际会踩到的坑。
@@ -74,8 +78,14 @@ fspm get claude-code-for-pms
 1. **它们不是给孩子用的 App。** 需要家长先有一个能跑 Skill 的 AI 客户端，孩子坐在旁边、由你操作。DeepTutor 除外。
 2. **星标高 ≠ 你用得上。** book-to-skill 只对"有正版技术书、想按章查"的人有用；learning-opportunities 服务的是写代码的人。
 3. **HelloAgents 别搞错。** 3.45k★ 是 jjyaoao/HelloAgents（配套框架），教材本体是 datawhalechina/hello-agents（87.8k★）。
-4. **许可证不统一。** free-ai-courses 是 CC BY-NC-ND（禁商用禁改）；DeepTutor 是 Apache-2.0；有几个仓库根目录没有 LICENSE，自用无碍，二次分发先看协议。
+4. **许可证不统一。** 本仓库的清单文本是 MIT；但被收录的项目各有其协议：free-ai-courses 是 CC BY-NC-ND（禁商用禁改），DeepTutor 是 Apache-2.0，有几个仓库根目录没有 LICENSE，自用无碍，二次分发先看原仓库协议。
 5. **三个已经停更。** codebase-to-course（2026-03）、ELI5（2026-03）、tutor-skills（2026-02）之后无新提交，装前先翻 issue。
+
+---
+
+## 贡献
+
+发现新仓库、星标变化、安装命令失效或踩坑补充，欢迎开 Issue / PR。收录标准只有一条：**真实存在、能装、能说清它替你干了什么**。
 
 ---
 
