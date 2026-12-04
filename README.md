@@ -1,10 +1,10 @@
 # 10 个开源教育 Skill · 核实清单
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#)
 [![Skills](https://img.shields.io/badge/agent--skills-10-blue.svg)](#)
+[![Data](https://img.shields.io/badge/verified-2026--12--04-green.svg)](#)
 
-一份"看到就想收藏"的清单，值得先问三个问题：仓库真的存在吗？星标是真的吗？装了到底能干什么？
+一份看到就想收藏的清单，值得先问三个问题：仓库真的存在吗？星标是真的吗？装了到底能干什么？
 
 这份 README 把 10 个仓库逐个核对过（星标 / fork 数据抓取于 2026-12-04），附上每个仓库的真实能力、官方安装命令和实际会踩到的坑。
 
@@ -18,7 +18,7 @@
 
 | # | 项目 | 仓库 | 星标 | 一句话是什么 | 许可证 |
 |---|---|---|---|---|---|
-| 1 | DeepTutor | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 65.4k | 港大开源"终身家教"，教材灌库 + 按掌握度出题，有桌面版 | Apache-2.0 |
+| 1 | DeepTutor | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 65.4k | 港大开源终身家教，教材灌库 + 按掌握度出题，有桌面版 | Apache-2.0 |
 | 2 | book-to-skill | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 39.6k | 技术书 PDF 拆成按章加载的 skill | 未标注 |
 | 3 | codebase-to-course | [zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) | 5.8k | 代码仓库 → 带动画的单页交互课程 | 未标注 |
 | 4 | HelloAgents | [jjyaoao/HelloAgents](https://github.com/jjyaoao/HelloAgents) | 3.45k | 《Hello-Agents》教材配套框架 | 未标注 |
@@ -33,7 +33,7 @@
 
 ## 按需求挑，别全装
 
-**只想要"讲明白"** → ELI5（换语气讲原理）+ DeepTutor（建教材库、按薄弱点出题）
+**只想要讲明白** → ELI5（换语气讲原理）+ DeepTutor（建教材库、按薄弱点出题）
 
 **有课件要备考复习** → learn-from-materials（课件转带溯源的学习页）+ tutor-skills（Obsidian 复习库自动出题打分）
 
@@ -76,16 +76,16 @@ fspm get claude-code-for-pms
 ## 五个坑
 
 1. **它们不是给孩子用的 App。** 需要家长先有一个能跑 Skill 的 AI 客户端，孩子坐在旁边、由你操作。DeepTutor 除外。
-2. **星标高 ≠ 你用得上。** book-to-skill 只对"有正版技术书、想按章查"的人有用；learning-opportunities 服务的是写代码的人。
+2. **星标高 ≠ 你用得上。** book-to-skill 只对手里有正版技术书、想按章查的人有用；learning-opportunities 服务的是写代码的人。
 3. **HelloAgents 别搞错。** 3.45k★ 是 jjyaoao/HelloAgents（配套框架），教材本体是 datawhalechina/hello-agents（87.8k★）。
-4. **许可证不统一。** 本仓库的清单文本是 MIT；但被收录的项目各有其协议：free-ai-courses 是 CC BY-NC-ND（禁商用禁改），DeepTutor 是 Apache-2.0，有几个仓库根目录没有 LICENSE，自用无碍，二次分发先看原仓库协议。
+4. **许可证分两层。** 本仓库的清单文本是 MIT；被收录项目各有其协议——free-ai-courses 是 CC BY-NC-ND（禁商用禁改），DeepTutor 是 Apache-2.0，有几个仓库根目录没有 LICENSE，自用无碍，二次分发先看原仓库。
 5. **三个已经停更。** codebase-to-course（2026-03）、ELI5（2026-03）、tutor-skills（2026-02）之后无新提交，装前先翻 issue。
 
 ---
 
 ## 贡献
 
-发现新仓库、星标变化、安装命令失效或踩坑补充，欢迎开 Issue / PR。收录标准只有一条：**真实存在、能装、能说清它替你干了什么**。
+发现新仓库、星标变化、命令失效或踩坑补充，欢迎开 Issue / PR。收录标准只有一条：**真实存在、能装、能说清它替你干了什么**。
 
 ---
 
